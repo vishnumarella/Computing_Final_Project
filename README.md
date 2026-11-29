@@ -72,30 +72,15 @@ The script reads these settings from `config.yaml`; the configuration file in th
 
 The downstream script generates:
 
-- A volcano plot using adjusted p-values and log2 fold changes.
+- A volcano plot 
 - A variance-stabilizing transformation (VST) of the count data.
-- PCA coordinates and a PCA plot based on VST values.
-- A heatmap of the top significant genes using row-wise Z-score normalization.
-- A preranked GSEA analysis using PyDESeq2 Wald statistics and the mouse MSigDB Hallmark collection through GSEApy.
+- PCA coordinates and a PCA plot 
+- A heatmap of the top significant genes 
+- A preranked GSEA analysis using PyDESeq2 
 - Tables of all tested pathways and significant PCOS-/Control-enriched pathways.
-- Enrichment plots for the top significant pathways in each direction.
+- Enrichment plots
 
 For the treatment-versus-control contrast, positive normalized enrichment score (NES) indicates enrichment toward the PCOS/treatment end of the ranked list; negative NES indicates enrichment toward the Control end.
-
-## Repository contents
-
-```text
-.
-├── README.md
-├── differential_expression.py
-├── config.yaml                 # Add your run-specific configuration
-├── requirements.txt
-├── metadata/
-│   └── samplesheet.csv
-├── figures/                    # Optional, selected final figures only
-├── pipeline_details.md         # Add exact nf-core run/version/parameters
-└── .gitignore
-```
 
 The script expects `config.yaml` and the count matrix path specified inside that file. The count matrix is intentionally not committed to GitHub. Obtain it from the original public dataset or a permanent data repository, then place it at the configured location.
 
@@ -174,27 +159,6 @@ Before making the repository public or submitting it, complete `pipeline_details
 
 A complete history of every terminal command is not required for a clear methods description. Record the commands or parameter settings that materially affect the workflow.
 
-## Data availability and file policy
-
-To keep the GitHub repository focused and manageable:
-
-**Include**
-- Analysis scripts.
-- Configuration file with relative paths and no credentials.
-- Sample metadata needed to interpret the analysis.
-- README and pipeline documentation.
-- A small selection of final figures, if useful.
-
-**Do not commit**
-- Raw FASTQ files.
-- Large intermediate nf-core outputs.
-- BAM/BAI files, bigWig files, temporary Nextflow work directories, or complete pipeline output folders.
-- Large processed count matrices or result bundles when they are better distributed through Figshare or another permanent data repository.
-- Passwords, access tokens, private keys, or other credentials.
-
-If processed or postprocessed data are deposited on Figshare, add the DOI and citation here:
-
-`Data repository DOI: [ADD FIGSHARE DOI/LINK]`
 
 ## Citation
 
