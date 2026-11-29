@@ -143,7 +143,7 @@ Add the run-specific `config.yaml` to the repository root. Make sure its file pa
 From the repository root, run:
 
 ```bash
-python differential_expression.py
+python Visualizations.py
 ```
 
 The script creates the output directories specified in the configuration and writes the differential-expression tables, Excel workbook, plots, PCA coordinates, heatmap gene list, and GSEA results.
